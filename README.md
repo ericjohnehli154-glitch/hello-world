@@ -2,7 +2,7 @@
 
 A simple Python greeter.
 
-## Instalation
+## Installation
 
 No dependencies required — just Python 3.
 
@@ -12,7 +12,7 @@ No dependencies required — just Python 3.
 python greet.py
 ```
 
-## Exemple
+## Example
 
 ```
 Hello, World!
